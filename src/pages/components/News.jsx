@@ -38,13 +38,12 @@ const conferences = [
     international: true,
     texts: {
       upcoming:
-        "Will be visiting AI, semiconductor (chip), and smart-technology research laboratories in Taiwan, including National Chung Hsing University (NCHU), Taichung, where I will give a research presentation.",
+        "Will be visiting AI, semiconductor (chip), and smart-technology research laboratories in Taiwan, including National Chung Hsing University (NCHU), Taichung, where I will give a research presentation, and National Taiwan University (NTU), Taipei, along with the TSMC Museum of Innovation. I will also be attending a conference, giving an oral presentation, and taking part in the Gear Up forums.",
       ongoing:
-        "Visiting AI, semiconductor (chip), and smart-technology research laboratories in Taiwan, including National Chung Hsing University (NCHU), Taichung, where I am giving a research presentation.",
-      past: "Visited AI, semiconductor (chip), and smart-technology research laboratories in Taiwan, including National Chung Hsing University (NCHU), Taichung, where I gave a research presentation.",
+        "Visiting AI, semiconductor (chip), and smart-technology research laboratories in Taiwan, including National Chung Hsing University (NCHU), Taichung, where I am giving a research presentation, and National Taiwan University (NTU), Taipei, along with the TSMC Museum of Innovation. I am also attending a conference, giving an oral presentation, and taking part in the Gear Up forums.",
+      past: "Visited AI, semiconductor (chip), and smart-technology research laboratories in Taiwan, including National Chung Hsing University (NCHU), Taichung, where I gave a research presentation, and National Taiwan University (NTU), Taipei, along with the TSMC Museum of Innovation. I also attended a conference, gave an oral presentation, and took part in the Gear Up forums.",
     },
     note: "Returning to Aggieland on Nov 12, 2026.",
-    href: "https://www.nchu.edu.tw/en-index",
   },
   {
     start: "2026-12-14",
