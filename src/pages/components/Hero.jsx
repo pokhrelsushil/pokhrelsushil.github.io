@@ -42,9 +42,10 @@ const Hero = () => {
 
             {/* Description */}
             <p className="text-base sm:text-lg md:text-xl text-gray-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
-              Interdisciplinary researcher working at the intersection of robotics, mechatronics, machine learning,
-              and chemical and biomedical engineering, with a focus on autonomous and cyber–physical systems and
-              control to address real-world challenges.
+              Interdisciplinary researcher working where robotics, physical AI, mechatronics, machine learning,
+              computational mechanics, applied mathematics, and chemical and biomedical engineering meet. I focus
+              on autonomous and cyber–physical systems and on dynamic systems and control, turning ideas into
+              solutions for real-world problems.
             </p>
 
             {/* Action Buttons */}

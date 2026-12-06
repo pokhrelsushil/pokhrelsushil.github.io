@@ -73,13 +73,13 @@ const About = () => {
               </div>
 
               <p className="text-lg text-gray-700 leading-relaxed">
-                Interdisciplinary researcher specializing in the convergence of
-                robotics, materials science and engineering, quantum
-                computing, machine learning, chemical engineering, electrical
-                engineering, and biomedical engineering. My research focuses on bridging theoretical
-                foundations with practical applications to address complex
-                real-world challenges through innovative, cross-disciplinary
-                approaches.
+                I am an interdisciplinary researcher working where robotics,
+                machine learning, quantum computing, materials science and
+                engineering, and chemical, electrical and biomedical
+                engineering meet. My research connects theory with practice:
+                I take ideas from first principles to working applications,
+                drawing on more than one field at a time to tackle complex
+                real-world challenges.
               </p>
             </div>
 
@@ -125,14 +125,26 @@ const About = () => {
                 Beyond the lab, I conduct ongoing field studies in football (or
                 soccer, depending on which side of the Atlantic I am standing
                 on). The findings remain inconclusive, so the experiments
-                continue every weekend. I am also a keen traveller and treat
-                every excursion as an exploratory study: the data collection is
-                highly subjective and the detours are frequent.
+                continue every weekend. Off the pitch, I keep testing strategy
+                in other games, where every loss counts as valuable negative
+                data.
+              </p>
+              <p className="text-lg text-gray-700 leading-relaxed">
+                I am also a keen traveller and treat every trip and excursion
+                as an exploratory study. The sampling method is mostly
+                "wherever the trail leads", the data collection is highly
+                subjective, and the detours are frequent, though they usually
+                turn out to be the best part of the results.
               </p>
               <p className="text-lg text-gray-700 leading-relaxed">
                 In the kitchen, I run small-scale experiments in applied
-                chemistry. Not every trial is reproducible, but most of them are
-                edible. And when the experiments are done, a good book keeps the
+                chemistry, with a focus on authentic dishes cooked the way they
+                are made at home. The original recipe serves as the control
+                group. Not every trial is reproducible, but most of them are
+                edible, and the best ones are always shared.
+              </p>
+              <p className="text-lg text-gray-700 leading-relaxed">
+                And when the experiments are done, a good book keeps the
                 curiosity running and the next hypothesis coming.
               </p>
             </div>
