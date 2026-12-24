@@ -541,7 +541,7 @@ const Experience = () => {
               {/* Domain Areas (immediately below Industry Experience) */}
               <div className="mt-10 bg-white rounded-lg border border-gray-200 p-6 shadow-sm">
                 <h3 className="text-lg font-bold text-gray-900 mb-5">
-                  Domain and Research Interest Areas
+                  Domain / Research Interest Areas
                 </h3>
 
                 <div className="sm:columns-2 gap-x-8">
