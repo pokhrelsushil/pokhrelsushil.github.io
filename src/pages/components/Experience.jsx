@@ -103,19 +103,42 @@ const Experience = () => {
   // ✅ Domain areas directly below Industry Experience, grouped by theme
   const domainAreaGroups = [
     {
-      title: "AI Safety & Trustworthy ML",
+      title: "Foundation Models & Neural Architectures",
       areas: [
-        "AGI safety",
-        "LLM red-teaming",
-        "Model alignment",
-        "Model safety analysis",
-        "Multimodal safety",
-        "Privacy-preserving federated learning",
+        "Large Language Models (LLMs)",
+        "Vision Transformers (ViTs)",
+        "Multimodal foundation models (LMMs)",
+        "State Space Models (SSMs) and long-context architectures",
+        "Self-supervised learning",
+      ],
+    },
+    {
+      title: "Generative AI",
+      areas: [
+        "Diffusion models",
+        "Flow matching and continuous normalizing flows",
+        "Generative video and 4D synthesis",
+      ],
+    },
+    {
+      title: "Physical AI, Robotics & Control",
+      areas: [
+        "Robotics and embodied AI",
+        "World models for robotics",
+        "Autonomous AI agents and agentic workflows",
+        "Reinforcement Learning (RL)",
+        "Model Predictive Control (MPC)",
+        "Digital twins and sim-to-real learning",
+        "Data-driven modeling and control",
+        "Sparse sensing and sensor optimization",
       ],
     },
     {
       title: "Reasoning & Cognition",
       areas: [
+        "Test-time compute and inference-time reasoning",
+        "Neuro-symbolic AI",
+        "Causal machine learning",
         "Visual commonsense reasoning",
         "Commonsense reasoning for navigation",
         "Theory of Mind",
@@ -125,18 +148,33 @@ const Experience = () => {
       ],
     },
     {
-      title: "Robotics & Control",
+      title: "AI Safety & Trustworthy ML",
       areas: [
-        "Robotics and embodied AI",
-        "Model Predictive Control (MPC)",
-        "Data-driven modeling and control",
-        "Sparse sensing and sensor optimization",
+        "AGI safety",
+        "Mechanistic interpretability",
+        "Model alignment and RLHF/RLAIF",
+        "LLM red-teaming",
+        "Model safety analysis",
+        "Multimodal safety",
+        "Privacy-preserving federated and decentralized learning",
+      ],
+    },
+    {
+      title: "Graph-Based & Geometric Learning",
+      areas: [
+        "Graph Neural Networks (GNNs)",
+        "Geometric deep learning and equivariant networks",
+        "Topological deep learning",
       ],
     },
     {
       title: "Scientific ML & Dynamical Systems",
       areas: [
         "Scientific Machine Learning (SciML)",
+        "Physics-Informed Neural Networks (PINNs)",
+        "Neural operators",
+        "Differentiable programming and simulation",
+        "Molecular and biological foundation models",
         "Data-driven dynamical systems",
         "Nonlinear dynamics and chaos",
         "System identification (SINDy)",
@@ -160,8 +198,19 @@ const Experience = () => {
       title: "Applied Mathematics & Optimization",
       areas: [
         "Applied mathematics and computational science",
-        "Optimization and sparse regression",
+        "Mathematical optimization and sparse regression",
+        "Probabilistic sampling",
         "Stochastic modeling and uncertainty quantification",
+      ],
+    },
+    {
+      title: "Quantum & Emerging Computing",
+      areas: [
+        "Quantum computing",
+        "Quantum Machine Learning (QML)",
+        "Neuromorphic computing",
+        "Edge AI and TinyML",
+        "High-performance AI computing",
       ],
     },
   ];
